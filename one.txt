@@ -1,0 +1,14 @@
+Typescript:-
+===========
+1. High level programming language
+2. Typescript developed by microsoft
+3. Typescript you dont need to think about syntax error
+4. Typescript is super set of javascript
+======
+creating environment for Typescript:
+===
+1. nodejs mandatory
+2. npm init -y// - y accept every command 
+3. npm install -D Typescript@latest //-D: It will create Development Interface environment
+4. npx tsc --init : tsconfig.file
+======
