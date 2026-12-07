@@ -6,8 +6,16 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KakaraSasikiran/RT.git"
+  },
   "keywords": [],
-  "type": "commonjs",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/KakaraSasikiran/RT/issues"
+  },
+  "homepage": "https://github.com/KakaraSasikiran/RT#readme",
   "devDependencies": {
     "typescript": "^7.0.2"
   }
